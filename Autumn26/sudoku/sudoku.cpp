@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 #include <cmath>
-#include <cstdlib>
+#include <cstdlib> //needed for exit_failure
 #include <fstream>
 #include <vector>
 
@@ -168,7 +168,7 @@ bool valid_sudoku(const std::vector<int>& g){
     return true;
 }
 
-int main(int argc, char* argv[]){
+int main(int argc, char* argv[]){  //argc is argument count, char* is C-style string where argv[] is a vector of them
 
     if(argc != 2){
         std::cout << "one argument needed" << std::endl;
